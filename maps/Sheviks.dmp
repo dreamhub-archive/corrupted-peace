@@ -1,0 +1,57 @@
+"a" = (/turf,/area)
+"b" = (/map/generator/Sheviks_Thread_of_Gold,/turf,/area)
+"c" = (/map/building/wall/sidewall/interior/orecrest,/turf,/area)
+"d" = (/map/building/wall/interior/orecrest,/turf,/area)
+"e" = (/turf/map/ground/woodfloor,/area)
+"f" = (/NPC/shopkeeper/Shevik_Cresora,/turf/map/ground/woodfloor,/area)
+"g" = (/obj/furniture/container/shelf/Sheviks_dye,/turf/map/ground/woodfloor,/area)
+"h" = (/obj/furniture/Orecrest_Red/screen{pri_clr = "light blue"; sec_clr = "gold"},/turf/map/ground/woodfloor,/area)
+"i" = (/obj/furniture/Orecrest_Red/counter,/turf/map/ground/woodfloor,/area)
+"j" = (/obj/furniture/container/shelf/clothes_shelf/Sheviks,/turf/map/ground/woodfloor,/area)
+"k" = (/map/building/wall/sidewall/exterior/orecrest,/turf,/area)
+"l" = (/NPC/guard/Orecrest/Militia{dir = 4},/turf/map/ground/woodfloor,/area)
+"m" = (/map/building/entrance_marker{name = "Sheviks1"; dir = 1},/turf/map/ground/woodfloor,/area)
+"n" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"o" = (/map/building/door,/map/building/wall/arch/exterior/orecrest{top = /map/building/wall/sidewall/exterior/orecrest},/turf/map/ground/woodfloor,/area)
+"p" = (/map/building/sign{name = "Shevik's Thread of Gold"; desc = "<B>Shevik's Thread of Gold"; icon_state = "Sheviks"},/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"q" = (/map/building/exit_marker{name = "Sheviks2"},/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+baaaaaaaaaaaaaaaa
+"}
+
+(1,1,2) = {"
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaacdddddddcaaaa
+aaaaceeefeggcaaaa
+aaaacheiiieecaaaa
+aaaacjjeeejjcaaaa
+aaaaceeeeeeecaaaa
+aaaacjjeeejjcaaaa
+aaaakleeeemekaaaa
+aaaannnnnnopnaaaa
+aaaaaaaaaaqaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+"}

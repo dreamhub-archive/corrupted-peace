@@ -1,0 +1,52 @@
+// DM Environment file for Corrupted Peace.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: 
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "furniture"
+#define FILE_DIR "mapping"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Corrupted Peace.dm"
+#include "furniture\defaultlight.dm"
+#include "furniture\orecrestred.dm"
+#include "mapping\turfs.dm"
+#include "mapping\walls.dm"
+#include "maps\Cathedral.dm"
+#include "maps\MiningHall.dm"
+#include "maps\Orecrest.dm"
+#include "maps\AlchemicalSupply.dmm"
+#include "maps\DyeEmporium.dmm"
+#include "maps\Horvac.dmm"
+#include "maps\LasciviousLockes.dmm"
+#include "maps\library.dmm"
+#include "maps\mines.dmm"
+#include "maps\Orecrest.dmp"
+#include "maps\OrecrestInterior.dmp"
+#include "maps\Sheviks.dmp"
+#include "npcs\AndrinorsForge.dm"
+#include "npcs\BertFaven.dm"
+#include "npcs\CrackedSapphire.dm"
+#include "npcs\GloryVein.dm"
+#include "npcs\HorvacBilman.dm"
+#include "npcs\IndigoRush.dm"
+#include "npcs\KevinPajorna.dm"
+#include "npcs\LasciviousLocks.dm"
+#include "npcs\Library.dm"
+#include "npcs\MelindasDye.dm"
+#include "npcs\OrecrestGuards.dm"
+#include "npcs\ParkviewGlade.dm"
+#include "npcs\Sheviks.dm"
+#include "npcs\TheBloodyAnvil.dm"
+// END_INCLUDE
+

@@ -1,0 +1,41 @@
+"a" = (/turf,/area)
+"b" = (/map/building/wall/sidewall/interior/orecrest,/turf,/area)
+"c" = (/map/building/wall/interior/orecrest,/turf,/area)
+"d" = (/obj/furniture/bed,/turf/map/ground/woodfloor,/area)
+"e" = (/turf/map/ground/woodfloor,/area)
+"f" = (/obj/furniture/container/wardrobe,/obj/furniture/screen,/turf/map/ground/woodfloor,/area)
+"g" = (/obj/furniture/container/chest/medium,/turf/map/ground/woodfloor,/area)
+"h" = (/map/building/floor/interior/orecrest,/map/building/door/sidel{locked = 1; lock = "Librarian's key"},/map/building/wall/sidewall/exterior/orecrest/doorway,/turf,/area)
+"i" = (/obj/furniture/container/shelf/Melindas_dye,/turf/map/ground/woodfloor,/area)
+"j" = (/map/building/floor/interior/orecrest,/map/building/wall/arch/interior/orecrest,/map/building/door,/turf,/area)
+"k" = (/NPC/shopkeeper/Melinda_Gerst,/turf/map/ground/woodfloor,/area)
+"l" = (/obj/furniture/Orecrest_Red/counter,/turf/map/ground/woodfloor,/area)
+"m" = (/NPC/guard/Orecrest/Militia{dir = 4},/turf/map/ground/woodfloor,/area)
+"n" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"o" = (/map/natural/water/waterfall,/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/map/building/wall/exterior/orecrest{icon_state = "win1"; top = 0},/turf,/area)
+"p" = (/map/building/wall/sidewall/exterior/orecrest,/turf,/area)
+"q" = (/map/building/entrance_marker{dir = 1; name = "Mel1"},/turf/map/ground/woodfloor,/area)
+"r" = (/map/building/wall/exterior/orecrest{icon_state = "wall1l"; top = /map/building/wall/sidewall/exterior/orecrest},/map/building/sign{desc = "<B>Melinda's Dye Emporium"; icon_state = "Melinda"; name = "Melinda's Dye Emporium"},/turf,/area)
+"s" = (/map/building/wall/arch/exterior/orecrest{top = /map/building/wall/sidewall/exterior/orecrest},/map/building/door,/turf/map/ground/woodfloor,/area)
+"t" = (/map/building/exit_marker{name = "Mel2"},/turf,/area)
+"u" = (/map/generator/Melindas_Dye_Emporium,/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaabccccbccbaaa
+aaaaabddefbeebaaa
+aaaaabgeeeheebaaa
+aaaaabccccbeebaaa
+aaaaabiiiicjcbaaa
+aaaaabeeeeekebaaa
+aaaaabiiiiellbaaa
+aaaaabeeeeeeebaaa
+aaaaabiiiieeebaaa
+aaaaabmeeeeeebaaa
+aaaaanoooonpqbaaa
+aaaaaaaaaaarsnaaa
+aaaaaaaaaaaataaaa
+aaaaaaaaaaaaaaaaa
+uaaaaaaaaaaaaaaaa
+"}

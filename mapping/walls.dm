@@ -1,0 +1,111 @@
+map/building/wall
+	icon_state="wall1"
+	interior/orecrest
+		icon='orecrestin.dmi'
+		texture="rough"
+		top=/map/building/wall/sidewall/interior/orecrest
+	exterior/orecrest
+		icon='orecrestex.dmi'
+		top=null //outside walls will not normally want tops, because there are walls or roofs above
+		// them (exception: when there's no roof or walk way on top that you want players to see)
+		texture="rough"
+	interior/CrimsonHammer
+		icon='crimsonhammer.dmi'
+	interior/orecrestfancy
+		icon='fancyorecrestin.dmi'
+		top=/map/building/wall/sidewall/interior/orecrest
+	interior/OrecrestShanty
+		icon='oreshantyex.dmi'
+		texture="rough"
+		top=/map/building/wall/sidewall/interior/oreshanty
+	interior/Cathedral
+		icon='cathedralin.dmi'
+		texture="rough"
+		top=/map/building/wall/sidewall/exterior/orecrest/gray
+		// I'm using the texture to give my walls some extra relief (the actual stone texture is very plain)
+	interior/OrecrestGray
+		icon='oregrayex.dmi'
+		texture="rough"
+		top=/map/building/wall/sidewall/exterior/orecrest/gray
+	exterior/CrimsonHammer
+		icon='crimsonhammer.dmi'
+		top=null
+	exterior/Cathedral
+		icon='cathedral.dmi'
+		top=null
+	exterior/OrecrestGray
+		icon='oregrayex.dmi'
+		texture="rough"
+	exterior/OrecrestShanty
+		icon='oreshantyex.dmi'
+		texture="rough"
+	exterior/OrecrestGraySnow
+		icon='oregraysnowex.dmi'
+		texture="rough"
+	exterior/WoodenPalisade
+		icon='woodenpalisade.dmi'
+		texture="rough"
+		icon_state="wall"
+	arch
+		interior/Cathedral
+			icon='cathedralin.dmi'
+			icon_state="wall2arch"
+			texture="rough"
+			top=/map/building/wall/sidewall/exterior/orecrest/gray
+		interior/orecrest
+			icon='orecrestin.dmi'
+			icon_state="arch1"
+			texture="rough"
+			top=/map/building/wall/sidewall/interior/orecrest
+		exterior/orecrest
+			texture="rough"
+			icon='orecrestex.dmi'
+			icon_state="arch1"
+			top=null //see above
+		interior/CrimsonHammer
+			icon='crimsonhammer.dmi'
+			icon_state="arch1"
+		exterior/CrimsonHammer
+			icon='crimsonhammer.dmi'
+			icon_state="arch1"
+			top=null
+		interior/OrecrestGray
+			icon='oregrayex.dmi'
+			texture="rough"
+			icon_state="arch"
+			top=/map/building/wall/sidewall/exterior/orecrest/gray
+		exterior/OrecrestGray
+			icon='oregrayex.dmi'
+			texture="rough"
+			icon_state="arch"
+			top=null
+		interior/OrecrestShanty
+			icon='OreShantyEx.dmi'
+			texture="rough"
+			icon_state="arch"
+			top=/map/building/wall/sidewall/interior/oreshanty
+		exterior/OrecrestShanty
+			icon='OreShantyEx.dmi'
+			texture="rough"
+			icon_state="arch"
+			top=null
+	sidewall
+		interior/orecrest
+			icon='orecrestint.dmi'
+			doorway{icon_state="doorway";density=0}
+		interior/oreshanty
+			icon='oreshantyext.dmi'
+			doorway{icon_state="doorway";density=0}
+		exterior/orecrest
+			icon='orecrestext.dmi'
+			doorway{icon_state="doorway";density=0}
+			gray
+				icon='oregrayext.dmi'
+				// This was intended for the exterior gray set, but it can be used for some interiors, as well
+				doorway{icon_state="doorway";density=0}
+
+
+
+map/building/accessory/rail
+	icon='rail.dmi'
+	layer = 5

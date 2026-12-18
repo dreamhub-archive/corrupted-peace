@@ -1,0 +1,77 @@
+"a" = (/turf,/area)
+"b" = (/map/building/wall/sidewall/interior/orecrest,/turf,/area)
+"c" = (/map/building/wall/interior/orecrest,/map/building/stairs/west/interior/orecrest{icon_state = "sl2"},/turf,/area)
+"d" = (/map/building/wall/interior/orecrest,/turf,/area)
+"e" = (/map/building/stairs/west/interior/orecrest,/map/building/floor/interior/orecrest,/turf,/area)
+"f" = (/map/building/floor/interior/orecrest,/map/building/door/sidel,/map/building/wall/sidewall/interior/orecrest/doorway,/map/building/stairs_enter,/turf,/area)
+"g" = (/map/building/floor/interior/orecrest,/turf,/area)
+"h" = (/map/building/floor/interior/orecrest,/NPC/shopkeeper/Bert_Faven,/turf,/area)
+"i" = (/map/building/floor/interior/orecrest,/obj/furniture/container/shelf/general_shelf/Bert,/turf,/area)
+"j" = (/map/building/floor/interior/orecrest,/obj/furniture/counter,/turf,/area)
+"k" = (/map/building/wall/sidewall/exterior/orecrest,/turf,/area)
+"l" = (/map/building/floor/interior/orecrest,/NPC/guard/Orecrest/Militia{dir = 4},/turf,/area)
+"m" = (/map/building/floor/interior/orecrest,/map/building/entrance_marker{dir = 1; name = "ASin"},/turf,/area)
+"n" = (/map/building/wall/exterior/orecrest{icon_state = "wall1l"; texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"o" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/map/building/wall/exterior/orecrest{icon_state = "win1"; top = 0},/turf,/area)
+"p" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"q" = (/map/building/floor/interior/orecrest,/map/building/wall/arch/exterior/orecrest{top = /map/building/wall/sidewall/exterior/orecrest},/map/building/door,/turf,/area)
+"r" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/map/building/sign{desc = "<B>Bert's Alchemical Supply"; icon_state = "alchemical supply"; name = "Bert's Alchemical Supply"},/turf,/area)
+"s" = (/map/building/wall/exterior/orecrest{icon_state = "wall1r"; texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"t" = (/map/building/exit_marker{name = "ASout"},/turf,/area)
+"u" = (/map/generator/Alchemical_Supply,/turf,/area)
+"v" = (/map/building/wall/interior/orecrest,/map/building/accessory{icon = 'mapping/rail.dmi'; icon_state = "le"; layer = 5},/turf,/area)
+"w" = (/map/building/stairs_enter,/map/building/floor/interior/orecrest,/turf,/area)
+"x" = (/map/building/accessory{icon = 'mapping/rail.dmi'; icon_state = ""; layer = 5},/map/building/block,/turf,/area)
+"y" = (/map/building/floor/interior/orecrest,/obj/furniture/container/wardrobe,/map/building/accessory{icon = 'mapping/rail.dmi'; icon_state = "l"},/turf,/area)
+"z" = (/map/building/floor/interior/orecrest,/obj/furniture/screen,/turf,/area)
+"A" = (/map/building/floor/interior/orecrest,/obj/furniture/bed,/turf,/area)
+"B" = (/map/building/floor/interior/orecrest,/map/building/door{admitdir = 1; lock = "Bert's Key"; locked = 1},/map/building/wall/arch/interior/orecrest,/turf,/area)
+"C" = (/map/building/floor/interior/orecrest,/obj/furniture/container/crate,/turf,/area)
+"D" = (/map/building/floor/interior/orecrest,/obj/furniture/container/barrel,/turf,/area)
+"E" = (/map/building/floor/interior/orecrest,/obj/furniture/container/chest,/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaabbcbddbaaaaaaa
+aaaaaabbefggbaaaaaaa
+aaaaaabdddghbaaaaaaa
+aaaaaabiiijjbaaaaaaa
+aaaaaabgggggbaaaaaaa
+aaaaaabiiiggbaaaaaaa
+aaaaaaklgmggkaaaaaaa
+aaaaaanopqrosaaaaaaa
+aaaaaaaaataaaaaaaaaa
+uaaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,2) = {"
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaabddvddbaaaaaaa
+aaaaaabwxyzAbaaaaaaa
+aaaaaabgggggbaaaaaaa
+aaaaaabddBddbaaaaaaa
+aaaaaabCDgDCbaaaaaaa
+aaaaaabCCgCEbaaaaaaa
+aaaaaabDDgDEbaaaaaaa
+aaaaaanpopopsaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+"}

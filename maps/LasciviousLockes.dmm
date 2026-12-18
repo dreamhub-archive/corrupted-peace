@@ -1,0 +1,46 @@
+"a" = (/turf,/area)
+"b" = (/map/building/wall/sidewall/interior/orecrest,/turf,/area)
+"c" = (/map/building/wall/interior/orecrest,/turf,/area)
+"d" = (/obj/furniture/winerack,/turf/map/ground/woodfloor,/area)
+"e" = (/obj/furniture/container/wardrobe,/obj/furniture/screen,/turf/map/ground/woodfloor,/area)
+"f" = (/turf/map/ground/woodfloor,/area)
+"g" = (/obj/furniture/bed,/turf/map/ground/woodfloor,/area)
+"h" = (/obj/furniture/container/chest/medium,/turf/map/ground/woodfloor,/area)
+"i" = (/obj/furniture/light/brazier,/turf/map/ground/woodfloor,/area)
+"j" = (/map/building/floor/interior/orecrest,/map/building/wall/arch/interior/orecrest,/map/building/door,/turf,/area)
+"k" = (/map/building/wall/interior/orecrest,/obj/furniture/mirror,/turf,/area)
+"l" = (/NPC/barber/Lascivious_Locke,/turf/map/ground/woodfloor,/area)
+"m" = (/obj/furniture/chair/barber_chair,/turf/map/ground/woodfloor,/area)
+"n" = (/obj/furniture/wig_stand{pri_clr = "yellow"; hairstyle = "Long & Messy"},/turf/map/ground/woodfloor,/area)
+"o" = (/obj/furniture/Orecrest_Red/counter,/turf/map/ground/woodfloor,/area)
+"p" = (/obj/furniture/wig_stand{pri_clr = "red"; hairstyle = "Spiky"},/turf/map/ground/woodfloor,/area)
+"q" = (/obj/furniture/wig_stand{pri_clr = "black"; hairstyle = "Long Pontran Braids"},/turf/map/ground/woodfloor,/area)
+"r" = (/obj/furniture/wig_stand{pri_clr = "brown"; hairstyle = "Short Tradesman"},/turf/map/ground/woodfloor,/area)
+"s" = (/map/building/wall/sidewall/exterior/orecrest,/turf,/area)
+"t" = (/map/building/entrance_marker{name = "Lockes1"; dir = 1},/turf/map/ground/woodfloor,/area)
+"u" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"v" = (/map/natural/water/waterfall,/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/map/building/wall/exterior/orecrest{icon_state = "win1"; top = 0},/turf,/area)
+"w" = (/map/building/wall/arch/exterior/orecrest{top = /map/building/wall/sidewall/exterior/orecrest},/map/building/door,/turf/map/ground/woodfloor,/area)
+"x" = (/map/building/wall/exterior/orecrest{icon_state = "wall1r"; top = /map/building/wall/sidewall/exterior/orecrest},/map/building/sign{name = "Lascivious Locke's"; desc = "<B>Lascivious Locke's"; icon_state = "LLs"},/turf,/area)
+"y" = (/map/building/exit_marker{name = "Lockes2"},/turf,/area)
+"z" = (/map/generator/Lascivious_Lockes,/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+aaaaabcccccbaaaaa
+aaaaabdefggbaaaaa
+aaaaabfffhibaaaaa
+aaaaabfffffbaaaaa
+aaaaabjckkkkkbaaa
+aaaaabflfmfmnbaaa
+aaaaabooffffpbaaa
+aaaaabffffffqbaaa
+aaaaabffffffrbaaa
+aaaaabfffffffbaaa
+aaaaastbuvvvvuaaa
+aaaaauwxaaaaaaaaa
+aaaaaayaaaaaaaaaa
+aaaaaaaaaaaaaaaaa
+zaaaaaaaaaaaaaaaa
+"}

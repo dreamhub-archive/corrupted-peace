@@ -1,0 +1,44 @@
+"a" = (/turf,/area)
+"b" = (/map/building/wall/sidewall/interior/orecrest,/turf,/area)
+"c" = (/map/building/wall/interior/orecrest,/turf,/area)
+"d" = (/map/building/wall/interior/orecrest,/obj/furniture/mirror,/turf,/area)
+"e" = (/map/building/floor/interior/orecrest,/obj/furniture/container/crate,/turf,/area)
+"f" = (/map/building/floor/interior/orecrest,/obj/furniture/container/wardrobe,/turf,/area)
+"g" = (/map/building/floor/interior/orecrest,/turf,/area)
+"h" = (/map/building/floor/interior/orecrest,/obj/furniture/screen,/turf,/area)
+"i" = (/map/building/floor/interior/orecrest,/obj/furniture/bed,/turf,/area)
+"j" = (/map/building/floor/interior/orecrest,/obj/furniture/container/chest,/turf,/area)
+"k" = (/map/building/floor/interior/orecrest,/obj/furniture/container/barrel,/turf,/area)
+"l" = (/map/building/floor/interior/orecrest,/map/building/wall/arch/interior/orecrest,/map/building/door,/turf,/area)
+"m" = (/map/building/floor/interior/orecrest,/NPC/shopkeeper/Horvac_Bilman,/turf,/area)
+"n" = (/map/building/floor/interior/orecrest,/obj/furniture/container/shelf/general_shelf/Hervac,/turf,/area)
+"o" = (/map/building/floor/interior/orecrest,/obj/furniture/counter,/turf,/area)
+"p" = (/map/building/wall/sidewall/exterior/orecrest,/turf,/area)
+"q" = (/map/building/floor/interior/orecrest,/NPC/guard/Orecrest/Militia{dir = 4},/turf,/area)
+"r" = (/map/building/floor/interior/orecrest,/map/building/entrance_marker{name = "Horvacin"; dir = 1},/turf,/area)
+"s" = (/map/building/wall/exterior/orecrest{icon_state = "wall1l"; texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"t" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"u" = (/map/building/sign{name = "Hervac's General Supplies"; desc = "<B>Hervac's General Supplies"; icon_state = "general store"},/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"v" = (/map/building/floor/interior/orecrest,/map/building/wall/arch/exterior/orecrest{top = /map/building/wall/sidewall/exterior/orecrest},/map/building/door,/turf,/area)
+"w" = (/map/building/wall/exterior/orecrest{icon_state = "wall1r"; texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"x" = (/map/generator/Horvacs_Supplies,/turf,/area)
+"y" = (/map/building/exit_marker{name = "Horvacout"},/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaa
+aaaaaaaaaaaa
+aabcccdcbaaa
+aabefghibaaa
+aabegggjbaaa
+aabkggggbaaa
+aabclcccbaaa
+aabggggmbaaa
+aabnnnoobaaa
+aabgggggbaaa
+aabnnnggbaaa
+aabgggggbaaa
+aabnnnggbaaa
+aapqgggrpaaa
+aastttuvwaaa
+xaaaaaayaaaa
+"}

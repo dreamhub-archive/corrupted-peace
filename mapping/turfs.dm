@@ -1,0 +1,209 @@
+//defines sub-types that make use of Orecrest-specific icons
+//I would prefer you do the same for your region
+//It's ok to simply replace stuff within this file
+turf/map
+	name=""
+	ground //turf/map/ground is pre-defined
+		woodfloor
+			icon='orecrestin.dmi'
+			icon_state="floor1"
+			texture='roughwood.dmi'
+		stonefloor
+			icon='orecrestex.dmi'
+			icon_state="floor1"
+			texture="rough"
+		CrimsonHammer
+			icon='crimsonhammer.dmi'
+			stone
+				icon_state="stonefloor"
+			metal
+				icon_state="metalfloor"
+			grate
+				icon_state="gratefloor"
+		orecrestfancy
+			icon='fancyorecrestin.dmi'
+			icon_state="floor1"
+		orecrestgray
+			icon='oregrayex.dmi'
+			texture="rough"
+		cathedralin
+			icon='cathedralin.dmi'
+			icon_state="floor1"
+			texture="rough"
+	wall //so is turf/map/wall as well as blocks and vblocks
+		icon='orecrestex.dmi'
+		icon_state="wall1"
+		texture="rough"
+		density=1
+		OrecrestGray
+			icon='oregrayex.dmi'
+			texture="rough"
+		orecrestfancy
+			icon='fancyorecrestin.dmi'
+			texture=null
+		cliff
+			icon='mountain.dmi'
+			icon_state="cliff"
+			texture='rockytexture.dmi'
+			layer=2.8
+			density=1
+map/building/exit_marker/click_exit
+	trapdoor
+		icon='orecrestex.dmi'
+		icon_state="trapdoor"
+map/building/sign
+	icon='orecrestsigns.dmi' //over-riding the default icon for the sign...
+	banner
+		name="Orecrestian banner"
+		icon='orecrestbanner.dmi'
+		ter_clr="gold"
+		CrimsonHammer
+			name="Crimson Hammer banner"
+			icon='crimsonhammer.dmi'
+			icon_state="banner"
+			pri_clr="none"
+			sec_clr="none"
+			ter_clr="none"
+map/building/roof
+	icon_state="roof"
+	orecrest{icon='orecrestroof.dmi'}
+	CrimsonHammer{icon='crimsonhammer.dmi'}
+	thatch{icon='thatchroof.dmi'}
+map/building/accessory/statue
+	icon='orestatues.dmi'
+	layer=5.1
+
+turf/map/roof
+	icon_state="roof"
+	orecrest{icon='orecrestroof.dmi'}
+	orecrestsnowy{layer=3;icon='oresnowroof.dmi'}
+	CrimsonHammer{icon='crimsonhammer.dmi'}
+map/building/floor
+	icon_state="floor1"
+	interior
+		orecrest{icon='orecrestin.dmi';texture='roughwood.dmi'}
+		orecrestgray{icon='oregrayex.dmi';texture='roughwood.dmi'}
+		CrimsonHammer{icon='crimsonhammer.dmi'}
+		orecrestfancy{icon='fancyorecrestin.dmi';reflective=2}
+		Cathedral{icon='cathedralin.dmi';texture="rough"}
+		Scaffolding{icon='scaffold.dmi';icon_state="planks2";texture="rough";layer=2.9}
+		OreShanty{icon='OreShantyEx.dmi';icon_state="floor1";texture="rough";layer=2.9}
+		PracticeMat{icon='practicemat.dmi';icon_state="floor1";texture="roughwood";layer=2.9}
+	exterior
+		orecrest{icon='orecrestex.dmi';texture="rough"}
+		CrimsonHammer{icon='crimsonhammer.dmi'}
+		Cathedral{icon='cathedral.dmi';icon_state="gplaza";texture="rough";reflective=2}
+map/building/door
+	Orecrest_Heavy
+		icon='orecrestdoors.dmi'
+		icon_state="heavyc"
+		sidel
+			icon_state="heavylc"
+		sider
+			icon_state="heavyrc"
+	Orecrest_Braced
+		icon='orecrestdoors.dmi'
+		icon_state="bracedc"
+		sidel
+			icon_state="bracedlc"
+		sider
+			icon_state="bracedrc"
+	Orecrest_Tall_Braced
+		icon='orecrestdoors.dmi'
+		icon_state="tallbc"
+		sidel
+			icon_state="tallbc"
+		sider
+			icon_state="tallbc"
+map/building/stairs
+	north
+		exterior/orecrest
+			icon='orecrestex.dmi'//outdoor stairs actually keep the player on the same
+			floor2=2
+			texture="rough"
+			//floor; in some cases, there's no point in going up a floor outdoors...if you
+			//want to keep the player on the same layer, set floor2=1 in the map editor
+		interior/orecrest
+			icon='orecrestin.dmi'
+			floor2=2 //in-door stairs go up a floor by default
+			//(this is relative to the current floor; 1 = current floor, 2 = one up)
+		interior/orecrestshanty
+			icon='oreshantyex.dmi'
+			floor2=2
+		interior/orecrestfancy
+			icon='fancyorecrestin.dmi'
+			floor2=2
+		interior/scaffolding
+			icon='scaffold.dmi'
+			icon_state="ladder"
+			texture="rough"
+		interior/cathedral
+			icon='cathedralin.dmi'
+			texture="rough"
+	south
+		exterior/orecrest
+			icon='orecrestex.dmi'
+			floor2=2
+			texture="rough"
+		interior/orecrest
+			icon='orecrestin.dmi'
+			floor2=2
+		interior/orecrestshanty
+			icon='oreshantyex.dmi'
+			floor2=2
+		interior/orecrestfancy
+			icon='fancyorecrestin.dmi'
+			floor2=2
+		interior/scaffolding
+			icon='scaffold.dmi'
+			texture="rough"
+		interior/cathedral
+			icon='cathedralin.dmi'
+			texture="rough"
+	west
+		exterior/orecrest
+			icon='orecrestex.dmi'
+			floor2=2
+			texture="rough"
+		interior/orecrest
+			icon='orecrestin.dmi'
+			floor2=2
+		interior/orecrestshanty
+			icon='oreshantyex.dmi'
+			floor2=2
+		interior/orecrestfancy
+			icon='fancyorecrestin.dmi'
+			floor2=2
+		interior/scaffolding
+			icon='scaffold.dmi'
+			icon_state="ladder"
+			texture="rough"
+		interior/cathedral
+			icon='cathedralin.dmi'
+			texture="rough"
+	east
+		exterior/orecrest
+			icon='orecrestex.dmi'
+			floor2=2
+			texture="rough"
+		interior/orecrest
+			icon='orecrestin.dmi'
+			floor2=2
+		interior/orecrestshanty
+			icon='oreshantyex.dmi'
+			floor2=2
+		interior/orecrestfancy
+			icon='fancyorecrestin.dmi'
+			floor2=2
+		interior/scaffolding
+			icon='scaffold.dmi'
+			icon_state="ladder"
+			texture="rough"
+		interior/cathedral
+			icon='cathedralin.dmi'
+			texture="rough"
+
+
+map/natural/water/goldwater
+	pri_clr="light yellow"
+

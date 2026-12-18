@@ -1,0 +1,113 @@
+"a" = (/turf,/area)
+"b" = (/map/generator/Library_of_Orecrest,/turf,/area)
+"c" = (/map/building/wall/sidewall/interior/orecrest,/turf,/area)
+"d" = (/map/building/wall/interior/orecrest,/turf,/area)
+"e" = (/map/building/floor/interior/orecrest,/turf,/area)
+"f" = (/map/building/floor/interior/orecrest,/map/building/door/sidel{locked = 1; lock = "Librarian's key"},/map/building/wall/sidewall/exterior/orecrest/doorway,/turf,/area)
+"g" = (/map/building/floor/interior/orecrest,/obj/furniture/container/shelf/bookshelf/general_titles{owner = "Library of Orecrest"; pixel_y = 20; shop = 1},/turf,/area)
+"h" = (/map/building/floor/interior/orecrest,/NPC/librarian/Fessa_Torili,/turf,/area)
+"i" = (/map/building/floor/interior/orecrest,/obj/furniture/container/shelf/bookshelf/new_titles{pixel_y = 16; owner = "Library of Orecrest"; shop = 1},/turf,/area)
+"j" = (/map/building/floor/interior/orecrest,/obj/furniture/counter,/turf,/area)
+"k" = (/map/building/floor/interior/orecrest,/obj/furniture/container/shelf/bookshelf/new_titles{pixel_y = 20; owner = "Library of Orecrest"; shop = 1},/turf,/area)
+"l" = (/map/building/wall/sidewall/exterior/orecrest,/turf,/area)
+"m" = (/map/building/floor/interior/orecrest,/map/building/entrance_marker{name = "Libraryin"; dir = 1},/turf,/area)
+"n" = (/map/building/wall/exterior/orecrest{icon_state = "wall1l"; texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"o" = (/map/building/floor/interior/orecrest,/map/building/door,/map/building/wall/arch/exterior/orecrest{top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"p" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/map/building/sign{name = "The Library of Orecrest"; desc = "<B>The Library of Orecrest"; icon_state = "library"},/turf,/area)
+"q" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+"r" = (/map/building/wall/exterior/orecrest{texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/map/building/wall/exterior/orecrest{icon_state = "win1"; top = 0},/turf,/area)
+"s" = (/map/building/exit_marker{name = "Libraryout"},/turf,/area)
+"t" = (/map/building/floor/interior/orecrest,/obj/furniture/container/shelf/manuscript_shelf{pixel_y = 20},/turf,/area)
+"u" = (/map/building/wall/exterior/orecrest{icon_state = "wall1r"; texture = "rough"; top = /map/building/wall/sidewall/exterior/orecrest},/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+baaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,2) = {"
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,3) = {"
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaacdddcddddddddcaaa
+aaaceeefegggggggcaaa
+aaaceheceeeeeeeecaaa
+aaacijidegggggggcaaa
+aaaceeekeeeeeeeecaaa
+aaalmeeeeeeeegggcaaa
+aaanopqrqrqceeeecaaa
+aaaasaaaaaacegggcaaa
+aaaaaaaaaaaceeeecaaa
+aaaaaaaaaaacetttcaaa
+aaaaaaaaaaaleeeelaaa
+aaaaaaaaaaanrqqruaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,4) = {"
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaa
+"}

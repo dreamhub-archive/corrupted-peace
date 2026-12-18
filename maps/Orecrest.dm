@@ -1,0 +1,13 @@
+map/generator/Orecrest
+	floors=5
+map/generator/Orecrestguards
+	floors=10
+	interior=1
+	lighting=1
+map/generator/Orecrestmines
+	floors=10
+	interior=1
+	lighting=0
+map/generator/tempbuilding
+	floors=2
+	interior=1
