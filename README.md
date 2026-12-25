@@ -20,7 +20,7 @@ It shares a hub entry with Dream Forge, the codebase it was built from.
 | **Contents** | 22 source files · 9 maps · 31 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/corrupted-peace
+https://atomixentertainment.org/corrupted-peace
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
